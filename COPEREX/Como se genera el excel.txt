@@ -1,0 +1,2 @@
+* Solo se entra en el endpoitn excel y en Get se manda (Send and download)
+* Y se elige la ruta donde se quiere guardar
